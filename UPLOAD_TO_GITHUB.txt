@@ -1,0 +1,12 @@
+UPLOAD INSTRUCTIONS
+
+1. Extract BlockMotion.zip.
+2. Open https://github.com/NanzStudio/BlockMotion
+3. Choose Add file -> Upload files.
+4. Upload the CONTENTS of this folder (including the hidden .github folder).
+5. Commit directly to main.
+
+IMPORTANT:
+- Do not upload the outer BlockMotion folder as a nested folder.
+- The repository root should contain README.md, settings.gradle.kts, build.gradle.kts, gradle.properties, app/, and .github/.
+- This is an initial camera-preview foundation. Motion tracking and Minecraft character rigging are not implemented yet.

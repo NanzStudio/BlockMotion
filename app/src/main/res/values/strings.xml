@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BlockMotion</string>
+    <string name="camera_preview">Camera preview</string>
+    <string name="camera_starting">Preparing camera…</string>
+    <string name="camera_permission_required">Camera permission is required to use the preview.</string>
+    <string name="camera_unavailable">Selected camera is unavailable on this device.</string>
+    <string name="front_camera_active">Front camera active</string>
+    <string name="rear_camera_active">Rear camera active</string>
+    <string name="camera_error">Camera error: %1$s</string>
+    <string name="switch_camera">Switch camera</string>
+    <string name="mvp_note">Camera preview foundation • Motion tracking is not integrated yet</string>
+</resources>
